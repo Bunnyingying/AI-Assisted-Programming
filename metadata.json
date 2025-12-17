@@ -1,0 +1,5 @@
+{
+  "name": "AIcoding",
+  "description": "AI 辅助编程学习平台。It features a Smart Task Board with scaffolded, pre-defected tasks, a Controlled AI Workspace with ethical labeling, and a Teacher Dashboard for real-time class analytics.",
+  "requestFramePermissions": []
+}
